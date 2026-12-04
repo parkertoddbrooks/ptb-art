@@ -29,4 +29,4 @@ The shared prompt for the five fantasy stills, each scene's direction, and a fil
 | 5 | The Listening Wall | Moral imagination |
 | 6 | The Desire Path | Emergence |
 
-The prompts and the template are here for anyone to use. The images are © 2026 Parker Todd Brooks.
+Everything here, the images, the prompts and the template, is MIT licensed. See [LICENSE](LICENSE).
